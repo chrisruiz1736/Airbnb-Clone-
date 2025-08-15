@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+    font-family: Comfortaa;
+}
+
+body{ 
+    margin: 0;
+}
+
+.header1 img{ 
+  width: 80px; 
+}
+
+header {
+    background-color: #dddddd;
+    padding: 50px;
+
+}
+
+.header1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+nav {
+    display: flex;
+}
+
+nav a {
+    display: flex;
+    align-items: center;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.becomebtn{
+    background: none;
+    border: none;
+}
+
+.globebtn {
+    border-radius: 80px;
+}
+
+.header-right img{
+    width: 40px;
+}
+
+.header2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.line{
+    border: 0.5px solid rgb(75, 75, 75);
+}
+
+.search-container {
+    display: flex;
+    background-color: #ebebeb;
+    padding: 10px;
+    border-radius: 100px;
+}
+
+.wherebtn {
+    border-radius: 100px 0px 0px 100px;
+}
+
+.whobtn {
+    border-radius: 0px 100px 100px 0px;
+    display: flex;
+    align-items: center;
+}
+
+.header2 button {
+    text-align: left;
+    border: 0;
+}
+
+.header2 button input {
+    display: block;
+    background: none;
+    border: none;
+}
+
+.searchbtn {
+    background-color: red;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.searchbtn img {
+    filter: invert(1);
+}
+
+
+.card img{
+    width: 100%;
+}
+
+/*
+    flex = flexible
+    grid = rigid (strict)
+*/
+
+.row {
+    display: grid;
+    /* grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr; */
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+.footer {
+  background-color: #f7f7f7;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #222;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 30px;
+}
+
+.footer-section {
+  flex: 1 1 250px;
+}
+
+.footer-section h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 6px;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 30px;
+  font-size: 13px;
+  color: #555;
+}
+
+
+

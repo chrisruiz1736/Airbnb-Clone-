@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+    <title>Airbnb Clone</title>
+
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- https://www.airbnb.com/ -->
+    <!-- 
+        house: https://icons.iconarchive.com/icons/paomedia/small-n-flat/1024/house-icon.png 
+        hot air balloon: https://cdn4.iconfinder.com/data/icons/amusement-park-8/64/hot_air_balloon-transport-flight-balloon-1024.png
+        bell: https://icons.iconarchive.com/icons/paomedia/small-n-flat/512/bell-icon.png
+
+        globe: https://icons.iconarchive.com/icons/iconsmind/outline/512/Globe-icon.png
+        menu: https://creazilla-store.fra1.digitaloceanspaces.com/icons/3206632/menu-icon-md.png
+
+        fonts.google.com/icons
+    -->
+</head>
+<body>
+    <header>
+ 
+        <div class="header1">
+            <img src="https://pluspng.com/img-png/airbnb-logo-png-open-2000.png" alt="logo">
+
+            <nav>
+                <a href="">
+                    <img src="https://icons.iconarchive.com/icons/paomedia/small-n-flat/1024/house-icon.png " alt="">
+                    Homes
+                </a>
+                <a href="">
+                    <img src="https://cdn4.iconfinder.com/data/icons/amusement-park-8/64/hot_air_balloon-transport-flight-balloon-1024.png" alt="">
+                    Experiences
+                </a>
+                <a href="">
+                    <img src="https://icons.iconarchive.com/icons/paomedia/small-n-flat/512/bell-icon.png" alt="">
+                    Services
+                </a>
+            </nav>
+
+            <div class="header-right">
+                <button class="becomebtn">
+                    Become a host
+                </button>
+                <button class="globebtn">
+                    <img src="https://icons.iconarchive.com/icons/iconsmind/outline/512/Globe-icon.png" alt="">
+                </button>
+                <button class="globebtn">
+                    <img src="https://creazilla-store.fra1.digitaloceanspaces.com/icons/3206632/menu-icon-md.png" alt="">
+                </button>
+            </div>
+        </div>
+
+        <div class="header2">
+            <div class="search-container">
+                <button class="wherebtn">
+                    <label for="destination">Where</label>
+                    <input id="destination" type="text" placeholder="Search destinations">
+                </button>
+                <div class="line"></div>
+                <button>
+                    <label>Check in</label>
+                    <input type="text" placeholder="Add dates">
+                </button>
+                <div class="line"></div>
+                <button>
+                    <label>Check out</label>
+                    <input type="text" placeholder="Add dates">
+                </button>
+                <div class="line"></div>
+                <button class="whobtn">
+                    <div>
+                        <label>Who</label>
+                        <input type="text" placeholder="Add guest">
+                    </div>
+                    <div class="searchbtn">
+                        <img src="./searchbtn.svg">
+                    </div>
+                </button>
+            </div>
+        </div>
+    
+    </header>
+
+    <main>
+
+        <a class="h2" href="">Popular Homes</a>
+
+        <div class="row">
+            <div class="card">
+                <img src="./House-1.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+            <div class="card">
+                <img src="./House 2.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+            <div class="card">
+                <img src="./House 3.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+            <div class="card">
+                <img src="./House 4.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+            <div class="card">
+                <img src="./House 5.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+            <div class="card">
+                <img src="./House 6.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+        </div>
+
+        <a class="h2" href="">Popular Homes</a>
+
+        <div class="row">
+            <div class="card">
+                <img src="./House 7.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+            <div class="card">
+                <img src="./House 8.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+            <div class="card">
+                <img src="./House 9.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+            <div class="card">
+                <img src="./House 10.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+            <div class="card">
+                <img src="./House 11.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+            <div class="card">
+                <img src="./House 12.jpg" alt="">
+                <p>Hotel in New York</p>
+                <p>$400 for 2 nights</p>
+            </div>
+        </div>
+        <footer class="footer">
+  <div class="footer-top">
+    <div class="footer-section">
+      <h3>Inspiration for future getaways</h3>
+      <ul>
+        <li><strong>Popular</strong></li>
+        <li>Dallas - House rentals</li>
+        <li>San Juan - Condo rentals</li>
+        <li>Washington - Condo rentals</li>
+        <li>Portland - Villa rentals</li>
+        <li>Barcelona - Monthly Rentals</li>
+        <li>Port Aransas - Vacation rentals</li>
+        <li>Nice - Cabin rentals</li>
+        <li>London - House rentals</li>
+        <li>Pittsburgh - Monthly Rentals</li>
+        <li>Charlotte - Condo rentals</li>
+        <li>Charleston - Vacation rentals</li>
+        <li>Philadelphia - Vacation rentals</li>
+        <li>Pocono Mountains - House rentals</li>
+        <li>San Antonio - Condo rentals</li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Support</h3>
+      <ul>
+        <li>Help Center</li>
+        <li>AirCover</li>
+        <li>Anti-discrimination</li>
+        <li>Disability support</li>
+        <li>Cancellation options</li>
+        <li>Report neighborhood concern</li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Hosting</h3>
+      <ul>
+        <li>Airbnb your home</li>
+        <li>Airbnb your experience</li>
+        <li>AirCover for Hosts</li>
+        <li>Hosting resources</li>
+        <li>Community forum</li>
+        <li>Join a Hosting class</li>
+      </ul>
+      <h3>Airbnb</h3>
+      <ul>
+        <li>2025 Summer Release</li>
+        <li>Careers</li>
+        <li>Investors</li>
+        <li>Gift cards</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Airbnb, Inc. · Terms · Sitemap · Privacy · Your Privacy Choices</p>
+    <p>🌐 English (US) $ USD</p>
+  </div>
+</footer>
+
+    </main>
+</body>
+</html>
